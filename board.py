@@ -411,3 +411,7 @@ class Board:
         """达到2048后继续游戏"""
         self.keep_playing = True
         self.won = False
+    
+    def is_animating(self):
+        """检查是否正在播放动画"""
+        return self.animating

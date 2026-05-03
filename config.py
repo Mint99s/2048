@@ -17,13 +17,13 @@ FPS = 60
 
 # ==================== 棋盘设置 ====================
 GRID_SIZE = 4
-CELL_SIZE = 100
-CELL_MARGIN = 15
+CELL_SIZE = 90
+CELL_MARGIN = 12
 GRID_PADDING = 20
 BOARD_WIDTH = CELL_SIZE * GRID_SIZE + CELL_MARGIN * (GRID_SIZE + 1)
 BOARD_HEIGHT = BOARD_WIDTH
 BOARD_X = (WINDOW_WIDTH - BOARD_WIDTH) // 2
-BOARD_Y = 180
+BOARD_Y = 170
 
 # ==================== 动画设置 ====================
 ANIMATION_SPEED = 8  # 移动动画速度
@@ -98,10 +98,10 @@ def get_font(size, bold=False):
 FONT_TITLE = get_font(60, bold=True)
 FONT_SCORE_LABEL = get_font(14, bold=True)
 FONT_SCORE_VALUE = get_font(28, bold=True)
-FONT_CELL_LARGE = get_font(48, bold=True)
-FONT_CELL_MEDIUM = get_font(40, bold=True)
-FONT_CELL_SMALL = get_font(32, bold=True)
-FONT_CELL_TINY = get_font(24, bold=True)
+FONT_CELL_LARGE = get_font(42, bold=True)
+FONT_CELL_MEDIUM = get_font(36, bold=True)
+FONT_CELL_SMALL = get_font(28, bold=True)
+FONT_CELL_TINY = get_font(22, bold=True)
 FONT_BUTTON = get_font(20, bold=True)
 FONT_GAME_OVER = get_font(48, bold=True)
 FONT_GAME_OVER_SUB = get_font(20, bold=False)
