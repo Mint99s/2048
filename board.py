@@ -412,6 +412,7 @@ class Board:
         self.keep_playing = True
         self.won = False
     
+    @property
     def is_animating(self):
-        """检查是否正在播放动画"""
+        """检查是否正在播放动画（属性方式访问）"""
         return self.animating
